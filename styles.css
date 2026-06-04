@@ -1196,20 +1196,48 @@ button {
 
 .socials {
   display: flex;
-  gap: 10px;
+  align-items: center;
+  gap: 22px;
 }
 
-.socials a,
-.socials span {
+.socials a {
   display: grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: #0d4e2b;
+  width: 24px;
+  height: 24px;
+  color: rgba(255, 255, 255, 0.74);
+  transition:
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.socials a:hover {
   color: #fff;
-  font-size: 12px;
-  font-weight: 900;
+  transform: translateY(-1px);
+}
+
+.socials svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  stroke: none;
+}
+
+.socials a:nth-child(2) svg,
+.socials a:nth-child(3) svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.socials a:nth-child(4) svg path:last-child {
+  fill: none;
+  stroke: #050505;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .contact-link {
@@ -1244,6 +1272,11 @@ button {
   border-top: 1px solid var(--line-soft);
   color: var(--muted);
   font-size: 12px;
+}
+
+.heart {
+  color: var(--red);
+  font-weight: 800;
 }
 
 .page-main {

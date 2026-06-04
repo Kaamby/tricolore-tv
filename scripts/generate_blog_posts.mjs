@@ -357,7 +357,7 @@ function footer(prefix = "../") {
           </span>
         </a>
         <p>Il miglior servizio IPTV per guardare canali italiani e internazionali, film, serie TV e tanto altro.</p>
-        <div class="socials" aria-label="Social Tricolore TV"><span>f</span><span>x</span><span>ig</span><span>yt</span></div>
+        <div class="socials" aria-label="Social Tricolore TV"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3.3 0-5 2-5 5v3H6v4h3v4h4v-4h3.2l.8-4h-4V9c0-.7.3-1 1-1Z"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".9"/></svg></a><a href="https://wa.me/447933247115" target="_blank" rel="noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 19.5 6.6 16A8 8 0 1 1 9 18.1l-3.5 1.4Z"/><path d="M9.3 8.7c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.3.1.5-.1.7l-.4.5c.8 1.4 1.9 2.4 3.4 3.1l.6-.7c.2-.2.5-.3.8-.1l1.5.7c.3.1.4.3.4.6v.4c0 .5-.4 1-1 1.2-2 .6-5.8-1-7.8-4.1-1-1.5-1.2-2.8-.8-3.8Z"/></svg></a><a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3.7 10.8c-1 .4-.9 1.8.2 2.1l4.4 1.3 1.7 5.2c.3.9 1.4 1.1 2 .4l2.4-2.5 4.7 3.4c.8.6 1.9.1 2.1-.9L23 5.4c.2-1-1-1.8-2-.4Z"/><path d="m8.4 14.2 9.7-6.1-7.5 8.5"/></svg></a></div>
       </div>
       <div>
         <h3>Link rapidi</h3>
@@ -382,10 +382,7 @@ function footer(prefix = "../") {
       </div>
     </footer>
 
-    <div class="copyright">
-      <span>© 2026 Tricolore TV. Tutti i diritti riservati.</span>
-      <span>Made in Italy</span>
-    </div>`;
+    <div class="copyright"><span>© 2026 Tricolore TV. Tutti i diritti riservati.</span><span>Made with <span class="heart" aria-label="amore">♥</span> in Italy 🇮🇹</span></div>`;
 }
 
 function header() {
