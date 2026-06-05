@@ -9,6 +9,15 @@ const date = "2026-06-04";
 const site = "https://tricoloretv.com";
 const trialUrl =
   "https://wa.me/447933247115?text=Ciao%20Team%20Tricolore%20TV%2C%20sono%20interessato%20alla%20prova%20gratuita%20di%2024%20ore.%20Potete%20darmi%20accesso%3F%20Grazie!";
+const googleAnalytics = `    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R6KPD3V7N2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-R6KPD3V7N2');
+    </script>`;
 
 const posts = [
   {
@@ -567,6 +576,7 @@ function buildPost(post, index) {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../styles.css" />
+${googleAnalytics}
     <script type="application/ld+json">
 ${JSON.stringify(schema, null, 6)}
     </script>
@@ -649,6 +659,7 @@ function blogIndex() {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+${googleAnalytics}
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
