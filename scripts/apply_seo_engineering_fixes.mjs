@@ -293,9 +293,9 @@ function injectHomeSeo() {
   if (!html.includes("seo-italiani-estero")) {
     html = html.replace("</main>", `${keywordBlock}\n    </main>`);
   }
-  const reviewSchema = `,\n          {\n            "@type": "AggregateRating",\n            "itemReviewed": { "@id": "https://tricoloretv.com/#service" },\n            "ratingValue": "4.9",\n            "reviewCount": "1952",\n            "bestRating": "5",\n            "worstRating": "1"\n          }`;
-  if (!html.includes('"AggregateRating"')) {
-    html = html.replace(/\n\s*\]\n\s*\}\n\s*<\/script>/, `${reviewSchema}\n        ]\n      }\n    </script>`);
+  const productSchema = `,\n          {\n            "@type": "Product",\n            "@id": "https://tricoloretv.com/#product",\n            "name": "Tricolore TV IPTV Premium",\n            "image": "https://tricoloretv.com/assets/hero-italia-iptv.webp",\n            "description": "Abbonamento IPTV premium per utenti italiani con canali live, VOD, EPG, supporto 24/7 e configurazione multi-dispositivo.",\n            "brand": {\n              "@type": "Brand",\n              "name": "Tricolore TV"\n            },\n            "additionalType": "https://schema.org/Service",\n            "offers": {\n              "@type": "AggregateOffer",\n              "url": "https://tricoloretv.com/prezzi",\n              "priceCurrency": "EUR",\n              "lowPrice": "12.99",\n              "highPrice": "79.99",\n              "offerCount": "4",\n              "availability": "https://schema.org/InStock"\n            },\n            "aggregateRating": {\n              "@type": "AggregateRating",\n              "ratingValue": 4.9,\n              "reviewCount": 1952,\n              "bestRating": 5,\n              "worstRating": 1\n            }\n          }`;
+  if (!html.includes('"@id": "https://tricoloretv.com/#product"') && !html.includes('"itemReviewed"')) {
+    html = html.replace(/\n\s*\]\n\s*\}\n\s*<\/script>/, `${productSchema}\n        ]\n      }\n    </script>`);
   }
   fs.writeFileSync(filePath("index.html"), html);
 }

@@ -55,31 +55,32 @@
             }
           },
           {
-            "@type": "Service",
-            "@id": "https://tricoloretv.com/#service",
-            "name": "Abbonamento IPTV Italia",
-            "serviceType": "Servizio IPTV premium",
-            "areaServed": "IT",
-            "provider": {
-              "@id": "https://tricoloretv.com/#organization"
+            "@type": "Product",
+            "@id": "https://tricoloretv.com/#product",
+            "name": "Tricolore TV IPTV Premium",
+            "image": "https://tricoloretv.com/assets/hero-italia-iptv.webp",
+            "description": "Abbonamento IPTV premium per utenti italiani con canali live, VOD, EPG, supporto 24/7 e configurazione multi-dispositivo.",
+            "brand": {
+              "@type": "Brand",
+              "name": "Tricolore TV"
             },
-            "description": "Servizio IPTV premium per utenti italiani con canali live, VOD, EPG, supporto 24/7 e configurazione multi-dispositivo.",
+            "additionalType": "https://schema.org/Service",
             "offers": {
               "@type": "AggregateOffer",
+              "url": "https://tricoloretv.com/prezzi",
               "priceCurrency": "EUR",
               "lowPrice": "12.99",
               "highPrice": "79.99",
               "offerCount": "4",
               "availability": "https://schema.org/InStock"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.9,
+              "reviewCount": 1952,
+              "bestRating": 5,
+              "worstRating": 1
             }
-          },
-          {
-            "@type": "AggregateRating",
-            "itemReviewed": { "@id": "https://tricoloretv.com/#service" },
-            "ratingValue": "4.9",
-            "reviewCount": "1952",
-            "bestRating": "5",
-            "worstRating": "1"
           }
         ]
       }
